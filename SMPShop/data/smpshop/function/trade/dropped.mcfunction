@@ -1,0 +1,1 @@
+tellraw @s [{"text":"Your inventory is full. Dropped at your feet, pick up now: ","color":"yellow"},{"score":{"name":"#dropped","objective":"smpshop.tmp"}},{"text":" emerald(s). Only you can pick them up, but they can still despawn or burn."}]

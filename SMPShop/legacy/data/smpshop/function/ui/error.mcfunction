@@ -1,0 +1,1 @@
+tellraw @s [{"text":""},{"text":"[Open shop]","color":"yellow","clickEvent":{"action":"run_command","value":"/trigger shop set 1"},"hoverEvent":{"action":"show_text","contents":"Open the shop menu"}}]

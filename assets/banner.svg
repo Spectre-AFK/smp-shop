@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="SMP Shop">
+<rect width="1200" height="300" rx="16" fill="#0f1f1a"/>
+<g fill="#17362b"><rect y="260" width="1200" height="40"/><rect x="40" y="240" width="120" height="20"/><rect x="420" y="240" width="200" height="20"/><rect x="760" y="240" width="80" height="20"/></g>
+<g transform="translate(90 50)" shape-rendering="crispEdges">
+<path fill="#0b5c36" d="M60 0h60v20h20v20h20v100h-20v20h-20v20H60v-20H40v-20H20V40h20V20h20z"/>
+<path fill="#17c964" d="M60 20h60v20h20v100h-20v20H60v-20H40V40h20z"/>
+<path fill="#7df5ac" d="M60 40h40v20H80v60H60z"/>
+<path fill="#0f9a4c" d="M100 60h20v80H80v-20h20z"/>
+</g>
+<g font-family="Consolas,Menlo,monospace">
+<text x="320" y="140" font-size="84" font-weight="700" fill="#fff">SMP Shop</text>
+<text x="324" y="188" font-size="28" fill="#a9d8c0">Buy and sell for emeralds, right from chat</text>
+<text x="324" y="226" font-size="24" fill="#ffca3a">/trigger shop</text>
+</g></svg>
